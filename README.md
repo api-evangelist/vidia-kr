@@ -1,4 +1,4 @@
-# vidia-kr
+# VIDIA
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vidia-kr is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vidia.kr/
+VIDIA provides an AI-powered video creation platform that enables users to generate professional-quality videos with a single click. The service offers a marketplace of pre‑made packages, customizable templates, and a console for managing projects, points, and subscriptions. Users can browse showcases, purchase packages, and access help resources. VIDIA emphasizes user‑generated content, AI assistance, and transparent pricing, with detailed legal pages covering terms, privacy, refunds, and rights.
+
+**Areas:** Company · AI · Video · Platform · SaaS
+
+## VIDIA on APIs.io
+
+Everything profiled for VIDIA is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vidia-kr/](https://apis.io/providers/vidia-kr/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Vidia API](https://apis.io/apis/vidia-kr/vidia-api/) — Vidia provides an AI‑enhanced API and MCP platform for generating and managing media content.
+- [VIDIA API](https://apis.io/apis/vidia-kr/vidia-kr-api/) — VIDIA API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [PostApiV1PackagesRequest](https://apis.io/schemas/vidia-kr/vidia-kr-post-api-v1-packages-request/)
+- [PostApiV1QuotesRequest](https://apis.io/schemas/vidia-kr/vidia-kr-post-api-v1-quotes-request/)
+- [PostApiV1RunsRequest](https://apis.io/schemas/vidia-kr/vidia-kr-post-api-v1-runs-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vidia Kr Context](https://apis.io/jsonld/vidia-kr/vidia-kr-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VIDIA API Rules](https://apis.io/rules/vidia-kr/vidia-kr-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VIDIA Domain Security](https://apis.io/security/vidia-kr/vidia-kr-domain-security/)
+- [VIDIA Vulnerability Disclosure](https://apis.io/security/vidia-kr/vidia-kr-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VIDIA Plans Pricing](https://apis.io/plans/vidia-kr/vidia-kr-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vidia.kr/)
+- [Documentation](https://vidia.kr/help)
+- [Getting started](https://vidia.kr/signup)
+- [Pricing](https://vidia.kr/pricing)
+- [Support](https://vidia.kr/help/overview)
+- [Security](https://vidia.kr/legal/terms)
+- [Terms of service](https://vidia.kr/legal/terms)
+- [Privacy policy](https://vidia.kr/legal/privacy)
+- [Status](https://vidia.kr/status)
+
+## API Evangelist rating
+
+**Kin Score 56.1** — strong · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 49.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 73.2 |
+
+**Agent readiness 40.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vidia-kr/](https://apis.io/providers/vidia-kr/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VIDIA: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vidia-kr/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
